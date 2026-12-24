@@ -103,3 +103,16 @@ Show Header: Options to show the top header with color preview and hex code.
 ## Color Presets
 The prefabs starts with 4 colors in the color presets. This can be updated in the Setup section of the picker prefab.  
 Set the Preset Colors Id for different shared list between color pickers.
+
+
+## Fork 版本更新记录
+
+### 2026-12-24
+
+- 更新前 [`ff03c104d56b617a3d120f91e5fcbbf258989588`](https://github.com/judah4/HSV-Color-Picker-Unity/commit/ff03c104d56b617a3d120f91e5fcbbf258989588)
+- 验证节点 [`e71f3837ea4ead26bce4a88ad4d703593a9027d0`](https://github.com/judah4/HSV-Color-Picker-Unity/commit/e71f3837ea4ead26bce4a88ad4d703593a9027d0)
+- 上游 `master` [`ff03c104d56b617a3d120f91e5fcbbf258989588`](https://github.com/judah4/HSV-Color-Picker-Unity/commit/ff03c104d56b617a3d120f91e5fcbbf258989588)
+
+使用官方 `upm` 分支，包名为 `com.judahperez.hsvcolorpicker`，版本 3.2.1。旧包名为 `judah4.hsvcolorpickerunity`。请先安装 TextMeshPro，包清单未声明此依赖。使用 Unity 2022.3 和 TextMeshPro 3.0.7 编译了运行时代码，未进行编辑器交互测试。
+
+安装地址为 `https://github.com/AboutUnityUI/HSV-Color-Picker-Unity.git#upm`。
